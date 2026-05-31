@@ -17,7 +17,7 @@ export default function App() {
 
   return (
     <div className="app-container">
-      <h1>MERN Todo App</h1>
+      <h1>Task Manager App</h1>
       {authed ? (
         <>
           <div style={{ textAlign: 'right' }}>
